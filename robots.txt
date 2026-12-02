@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mahboob71.github.io/freeaivideogenerate.github.io/sitemap.xml
